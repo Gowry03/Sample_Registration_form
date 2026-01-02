@@ -1,0 +1,138 @@
+body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: "Lobster", sans-serif;
+            background: linear-gradient(135deg, #cbe9ff, #e7f3ff);
+            
+            font-family: "Archivo Black", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+
+  margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+        }
+
+        .fest-form {
+            background: white;
+            width: 420px;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+        }
+
+        .fest-form h2 {
+            text-align: center;
+            font-family: "Changa One", sans-serif;
+            color: rgb(48, 145, 219);
+            margin-bottom: 25px;
+            font-size: xx-large;
+        }
+
+        fieldset {
+            border: none;
+            padding: 0px;
+            background-color: #ffffff;
+        }
+
+        .input-box {
+            margin-bottom: 15px;
+        }
+
+        .input-box label {
+            display: block;
+            margin-bottom: 6px;
+            font-size: 14px;
+        }
+
+        .input-field {
+            display: flex;
+            align-items: center;
+            border: 2px solid #ddd;
+            border-radius: 12px;
+            padding: 10px;
+        }
+
+        .input-field i {
+            color: #0b4fa3;
+            margin-right: 10px;
+        }
+
+        .input-field input,
+        .input-field select {
+            border: none;
+            outline: none;
+            width: 100%;
+            font-size: 14px;
+            font-family: inherit;
+        }
+
+        .radio-group,
+        .check-group {
+            font-size: 14px;
+        }
+
+        .radio-group input,
+        .check-group input {
+            margin-left: 10px;
+            margin-right: 4px;
+        }
+
+        .check-line {
+            font-size: 13px;
+            margin: 15px 0;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 25px;
+            background: linear-gradient(to right, #007bff, #00c6ff);
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            opacity: 0.9;
+        }
+        .icon-select {
+    appearance: none;
+    background-image: url("https://cdn-icons-png.flaticon.com/512/3135/3135755.png");
+    background-repeat: no-repeat;
+    background-size: 18px;
+    background-position: 10px center;
+    padding-left: 40px;
+    cursor: pointer;
+}
+.input-field {
+    transition: all 0.3s ease;
+}
+
+.input-field:focus-within {
+    border-color: #007bff;
+    box-shadow: 0 0 10px rgba(0,123,255,0.4);
+    transform: scale(1.02);
+}
+.radio-group input,
+.check-group input {
+    accent-color: #007bff;
+    transform: scale(1.2);
+    transition: transform 0.2s;
+}
+
+.radio-group input:hover,
+.check-group input:hover {
+    transform: scale(1.4);
+}
+button {
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0,123,255,0.4);
+}
